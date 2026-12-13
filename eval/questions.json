@@ -1,0 +1,47 @@
+[
+  {
+    "type": "précise",
+    "question": "Quelle est la condition de rachat d'un module ?",
+    "reference": "Un module peut être racheté par le jury si trois conditions sont réunies : la note du module est supérieure ou égale à 8/20, la moyenne générale du semestre est supérieure ou égale à 9,50/20, et l'étudiant n'a aucune note éliminatoire (inférieure à 5/20) dans un autre module du semestre. Le rachat est limité à deux modules par année universitaire et n'est jamais automatique."
+  },
+  {
+    "type": "précise",
+    "question": "Comment est calculée la note d'un module ?",
+    "reference": "La note d'un module est calculée avec 40 % pour le contrôle continu (travaux pratiques, exposés, interrogations) et 60 % pour l'examen final."
+  },
+  {
+    "type": "précise",
+    "question": "Que se passe-t-il après trois absences non justifiées dans un module ?",
+    "reference": "Trois absences non justifiées dans un même module entraînent l'exclusion du module ; l'étudiant est orienté directement vers la session de rattrapage."
+  },
+  {
+    "type": "précise",
+    "question": "Qu'est-ce que HyDE et pourquoi l'utiliser ?",
+    "reference": "HyDE (Hypothetical Document Embeddings, Gao et al., 2022) demande au LLM d'écrire une réponse hypothétique à la question, puis recherche les documents proches de cette réponse. Cela rapproche la requête du style des documents et améliore la recherche quand la question est courte ou formulée différemment."
+  },
+  {
+    "type": "précise",
+    "question": "Quel algorithme de tokenisation utilise BERT ?",
+    "reference": "BERT utilise WordPiece, qui choisit les fusions de sous-mots qui maximisent la vraisemblance du corpus."
+  },
+  {
+    "type": "précise",
+    "question": "Qu'est-ce que QLoRA ?",
+    "reference": "QLoRA combine LoRA (mise à jour de faible rang avec les poids d'origine gelés) avec une quantification des poids en 4 bits au format NF4, ce qui permet d'adapter de grands modèles sur un seul GPU."
+  },
+  {
+    "type": "globale",
+    "question": "Quels sont les grands thèmes abordés dans ce corpus ?",
+    "reference": "Le corpus aborde : le règlement des études du Master (évaluation, compensation, rachat, rattrapage, assiduité, PFE) ; la tokenisation et les représentations vectorielles ; l'architecture Transformer ; les grands modèles de langage, leur alignement et le fine-tuning efficace ; le RAG, ses variantes avancées, GraphRAG et son évaluation ; les bases de l'apprentissage profond ; le guide du PFE et la recherche reproductible ; l'éthique de l'IA et la gouvernance des données."
+  },
+  {
+    "type": "globale",
+    "question": "Quelles règles encadrent l'évaluation et la validation des études dans le Master ?",
+    "reference": "Les modules sont notés à 40 % en contrôle continu et 60 % en examen final ; un module est acquis à 10/20 et capitalisé ; les modules d'une UE et les UE d'un semestre se compensent ; un module peut être racheté sous conditions (8/20, moyenne de 9,50/20, pas de note éliminatoire, deux modules par an au maximum) ; une session de rattrapage existe ; trois absences non justifiées excluent du module ; le PFE se valide à 10/20 sans rachat ; la fraude entraîne un zéro et le conseil de discipline."
+  },
+  {
+    "type": "globale",
+    "question": "Quels risques et limites des LLMs sont évoqués dans les documents ?",
+    "reference": "Les documents évoquent les hallucinations, la date de coupure et l'ignorance des documents privés, les contenus faux ou nuisibles, les biais hérités des données, les risques de fuite de données confidentielles, les injections de prompt, le coût élevé du fine-tuning complet et l'impact environnemental."
+  }
+]

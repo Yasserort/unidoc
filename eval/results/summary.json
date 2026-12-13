@@ -1,0 +1,68 @@
+{
+  "RAG naïf": {
+    "global": {
+      "Faithfulness": 0.867,
+      "Answer Relevance": 0.882,
+      "Context Precision": 0.583
+    },
+    "par_type": {
+      "Faithfulness": {
+        "globale": 1.0,
+        "précise": 0.822
+      },
+      "Answer Relevance": {
+        "globale": 0.882,
+        "précise": 0.882
+      },
+      "Context Precision": {
+        "globale": 0.458,
+        "précise": 0.667
+      }
+    },
+    "secondes_moyennes": 1.08
+  },
+  "RAG avancé": {
+    "global": {
+      "Faithfulness": 0.905,
+      "Answer Relevance": 0.903,
+      "Context Precision": 0.833
+    },
+    "par_type": {
+      "Faithfulness": {
+        "globale": NaN,
+        "précise": 0.905
+      },
+      "Answer Relevance": {
+        "globale": 0.9,
+        "précise": 0.904
+      },
+      "Context Precision": {
+        "globale": 0.833,
+        "précise": 0.833
+      }
+    },
+    "secondes_moyennes": 8.01
+  },
+  "GraphRAG": {
+    "global": {
+      "Faithfulness": 0.825,
+      "Answer Relevance": 0.873,
+      "Context Precision": 0.7
+    },
+    "par_type": {
+      "Faithfulness": {
+        "globale": 0.812,
+        "précise": 0.833
+      },
+      "Answer Relevance": {
+        "globale": 0.908,
+        "précise": 0.862
+      },
+      "Context Precision": {
+        "globale": NaN,
+        "précise": 0.7
+      }
+    },
+    "secondes_moyennes": 35.46
+  }
+}
