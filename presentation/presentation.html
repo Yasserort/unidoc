@@ -617,12 +617,12 @@ index = VectorStoreIndex(nodes, storage_context=chroma)
 retriever = index.as_retriever(similarity_top_k=5)
 chunks = retriever.retrieve(question)
 answer = llm.complete(PROMPT.format(context=chunks, q=question))</code></pre>
-<p class="muted small">Code complet, README et tests : dépôt GitHub du projet <code>unidoc-rag</code></p>
+<p class="muted small">Code complet, README et tests : <code>github.com/Yasserort/unidoc</code></p>
 </div>
 </div></div>
 <div class="slide-footer"><span>Partie 4/4 · Ouaret Yasser</span><span>UniDoc — Groupe 8 · RAG avancé &amp; GraphRAG</span></div>
 </div>
-<aside class="notes"><ul><li>Présenter la pile de bas en haut : PDF, LlamaIndex + Chroma, recherche hybride et reranker, GraphRAG, LLM via Groq, Ragas, interface Streamlit.</li><li>Un RAG naïf tient en une dizaine de lignes avec LlamaIndex (avancer le surlignage).</li><li>Les modèles d'embedding et de reranking tournent en local sur CPU ; seul le LLM est distant.</li><li>Le code, le README, le requirements.txt et 6 tests automatiques sont sur GitHub.</li></ul></aside>
+<aside class="notes"><ul><li>Présenter la pile de bas en haut : PDF, LlamaIndex + Chroma, recherche hybride et reranker, GraphRAG, LLM via Groq, Ragas, interface Streamlit.</li><li>Un RAG naïf tient en une dizaine de lignes avec LlamaIndex (avancer le surlignage).</li><li>Les modèles d'embedding et de reranking tournent en local sur CPU ; seul le LLM est distant.</li><li>Le code, le README, le requirements.txt et 6 tests automatiques sont sur GitHub, à l'adresse github.com/Yasserort/unidoc.</li></ul></aside>
 </section>
 <section data-timing="180" class="">
 <div class="slide-shell">
@@ -689,7 +689,7 @@ answer = llm.complete(PROMPT.format(context=chunks, q=question))</code></pre>
 <p><b>Edge et al., 2024</b> — From Local to Global: A Graph RAG Approach</p>
 <p><b>Traag et al., 2019</b> — From Louvain to Leiden</p>
 <p><b>Es et al., 2023</b> — Ragas: Automated Evaluation of RAG</p>
-<p class="muted">Code : dépôt GitHub <code>unidoc-rag</code></p>
+<p class="muted">Code : <code>github.com/Yasserort/unidoc</code></p>
 </div>
 </div>
 <div class="slide-footer"><span>Conclusion · Ouaret Yasser</span><span>UniDoc — Groupe 8 · RAG avancé &amp; GraphRAG</span></div>

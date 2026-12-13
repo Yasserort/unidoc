@@ -23,8 +23,8 @@ Les deux questions fil rouge de l'exposé :
 Python **3.10 à 3.13**.
 
 ```bash
-git clone <url-du-depot>
-cd unidoc-rag
+git clone https://github.com/Yasserort/unidoc.git
+cd unidoc
 python -m venv .venv
 # Windows : .venv\Scripts\activate      Linux / macOS : source .venv/bin/activate
 
